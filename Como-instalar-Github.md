@@ -1,0 +1,1 @@
+Visita la página de descargas para GitHub Desktop . Da clic en Descargar para Windows. En la carpeta Download de tu computadora, da doble clic en el archivo de configuración de GitHub Desktop. GitHub Desktop se lanzará después de que se complete la instalación.
